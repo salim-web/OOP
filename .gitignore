@@ -1,0 +1,21 @@
+# Compiled C++ binaries
+abstractClass
+assignment
+circle
+copycontructor
+cuboid
+dynamicpolymorphism
+exceptionhandling
+inheritance
+operatoroverload
+points
+points2
+static
+staticpolymorphism
+temp
+vectorOverload
+
+# Common build artifacts
+*.o
+*.out
+*.exe
