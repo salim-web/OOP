@@ -7,10 +7,7 @@ class Matrix {
     int data[10][10];
 
 public:
-    Matrix(int m, int n) {
-        rows = m;
-        cols = n;
-    }
+    Matrix(int m, int n): rows(m), cols(n) {}
 
     void input() {
         cout << "Enter elements (" << rows << "x" << cols << "):\n";
@@ -60,6 +57,29 @@ Matrix multiplyMatrices(Matrix m1, Matrix m2) {
 
     return result;
 }
+
+// Matrix operator+(const Matrix m1, const Matrix m2) {
+//     Matrix result(m1.rows, m1.columns);
+
+//     for(int i = 0; i < m1.rows; i++) {
+//         for(int j = 0; j < m1.columns; j++) 
+//             result.data[i][j] = m1.data[i][j] + m2.data[i][j];
+//     }
+//     return result;
+// }
+
+// Matrix operator*(const Matrix m1, const Matrix m2) {
+//     Matrix result(m1.rows, m2.columns);
+
+//     for(int i = 0; i < m1.rows; i++) {
+//         for(int j = 0; j < m2.columns; j++) {
+//             result.data[i][j] = 0;
+//             for(int k = 0; k < m1.columns; k++)
+//                 result.data[i][j] += m1.data[i][k] * m2.data[k][j];
+//         }
+//     }
+//     return result;
+// }
 
 int main() {
     int r1, c1, r2, c2;
