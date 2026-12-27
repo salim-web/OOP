@@ -34,7 +34,7 @@ slope(): to return the slope of the line obtained by joining this point with the
 Write constructors with zero, one and two arguments to initialize objects. Also write a
 friend function to compute the distance between two points.
 
-<!-- 6. Define a class “string” with the following data members char *p; int size; and write
+6. Define a class “string” with the following data members char *p; int size; and write
 member functions to do the following (without using library function) and using dynamic
 memory allocation.
 • Length of the string
@@ -42,22 +42,22 @@ memory allocation.
 • Copy one string to another
 • Reverse the string 
 Write suitable constructors and destructors. Also write a copy constructor for the
-class. -->
+class.
 
 7. For the class “complex” defined in 4 above, overload the <<, >>, + and * operators in the
 usual sense. Also overload the unary – operator.
 
-<!-- 8. Define a class “time” to store time as hour, minute and second, all being integer values.
+8. Define a class “time” to store time as hour, minute and second, all being integer values.
 Write member functions to display time in standard formats. Also overload the ++ and –
 operators to increase and decrease a given time by one second where the minute and hour
-values will have to be updated whenever necessary. -->
+values will have to be updated whenever necessary.
 
-<!-- 9. Define a class to store matrices. Write suitable friend functions to add and multiply two
-matrices. -->
+9. Define a class to store matrices. Write suitable friend functions to add and multiply two
+matrices.
 
-<!-- 10. Write a class-based program implementing static members. -->
+10. Write a class-based program implementing static members.
 
-<!-- 11. Define a class student with the following specification:
+11. Define a class student with the following specification:
 rollno : integer sname : 20 characters
 Derive two classesartst and scst. The class artst will represent students belonging to arts
 stream and the class scst will represent students belonging to science stream. The artst class
@@ -67,22 +67,22 @@ data member sph, ch, ma and en to store marks obtained in Physics, Chemistry, Ma
 and English.
 Write the following member functions in the classes artst and scst; ctotal() : a function to
 calculate the total marks obtained by a student; takedata() : a function to accept values of the
-data members and show data() : a function to display the marks sheet of a student . -->
+data members and show data() : a function to display the marks sheet of a student .
 
-<!-- 12. Define an abstract base class printer. Derive three classes’ laser-printer, line-printer and
+12. Define an abstract base class printer. Derive three classes’ laser-printer, line-printer and
 inkjet-printer. The derived classes will have data members to store the features of that
 particular printer. Write pure virtual function display() in the base class and redefine it in the
-derived classes. -->
+derived classes.
 
-<!-- 13. Define a abstract base class figure and add to it pure virtual functions
+13. Define a abstract base class figure and add to it pure virtual functions
 display() : to display a figure
 get() : to input parameters of the figure
 area() : to compute the area of a figure
 perimeter() : to compute the perimeter of a figure.
 Derive three classes circle, rectangle and triangle from it. A circle is to be represented by its
 radius, rectangle by its length and breadth and triangle by the lengths of its sides. Write again
-function and write necessary statements to achieve run time polymorphism. -->
+function and write necessary statements to achieve run time polymorphism.
 
-<!-- 14. Write an interactive program to compute square root of a number. The input value must
+14. Write an interactive program to compute square root of a number. The input value must
 be tested for validity. If it is negative, the user defined function my_sqrt() should raise an
-exception -->
+exception
