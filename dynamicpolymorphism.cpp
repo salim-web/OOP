@@ -9,7 +9,7 @@ public:
     virtual double area() = 0;
     virtual double perimeter() = 0;
     
-    virtual ~Figure(){};
+    virtual ~Figure(){} // virtual destructor
 };
 
 class Circle: public Figure {

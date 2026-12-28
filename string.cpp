@@ -8,7 +8,7 @@ class String {
 public:
     String(): p(nullptr), size(0) {}
 
-    String(const String &other) {
+    String(const String& other) {
         if(other.p == nullptr){
             p = nullptr;
             size = 0;
@@ -50,7 +50,7 @@ public:
         return len;
     }
 
-    bool compare(String &other) {
+    bool compare(String& other) {
         int i = 0;
         while(p[i] != '\0' && other.p[i] != '\0') {
             if(p[i] != other.p[i])
@@ -60,7 +60,7 @@ public:
         return(p[i] == '\0' && other.p[i] == '\0');
     }
 
-    void copy(String &source) {
+    void copy(String& source) {
         delete[] p;
         size = source.length();
         p = new char[size + 1];

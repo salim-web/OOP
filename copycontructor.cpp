@@ -17,7 +17,7 @@ public:
         // vptr = v.vptr;  Shallow copy: copies the pointer address, not the array
         vptr = new int[size];
         for (int i = 0; i < size; i++)
-            vptr[i] = vptr[i];
+            vptr[i] = v.vptr[i];
     }
 
     void printVector(){

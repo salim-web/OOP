@@ -26,7 +26,7 @@ public:
     }
 };
 
-int student :: stcount;
+int student :: stcount; // declaration
 
 int main(){
     student a, b, c;
